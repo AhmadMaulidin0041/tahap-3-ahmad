@@ -1,0 +1,121 @@
+<!-- Menandakan tipe dokumen adalah HTML5 agar browser merender halaman dengan standar modern -->
+<!DOCTYPE html>
+<!-- Tag pembuka utama HTML dengan pengaturan atribut bahasa Indonesia (id) -->
+<html lang="id">
+<head>
+  <!-- Mengatur encoding karakter ke UTF-8 agar teks, simbol, dan emoji terbaca dengan benar -->
+  <meta charset="UTF-8">
+  <!-- Pengaturan penting untuk aspek responsivitas agar skala web otomatis pas saat dibuka di HP maupun Laptop -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Judul halaman galeri yang akan muncul pada bagian tab di atas web browser Anda -->
+  <title>FC Barcelona - Galeri</title>
+  
+  <!-- BOOTSTRAP CSS: Mengimpor framework CSS Bootstrap 5.3.3 online untuk mempercepat penataan tata letak -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- GOOGLE FONTS: Mengambil font premium 'Raleway' (untuk teks umum) dan 'Playfair Display' (untuk judul dekoratif) -->
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  
+  <!-- LUCIDE ICONS: Mengimpor pustaka skrip online Lucide untuk kebutuhan pembuatan ikon vektor (jika diperlukan) -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  
+  <!-- CSS KUSTOM: Menghubungkan file stylesheet internal (style.css) yang mengontrol warna dan efek hover khusus tim -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Tag Body: Menggunakan latar belakang putih, teks gelap, serta sistem flexbox kolom dengan tinggi minimal 100% layar -->
+<body class="bg-white text-dark d-flex flex-column min-vh-100">
+
+  <!-- ==================== BAGIAN NAVBAR (MENU UTAMA ATAS) ==================== -->
+  <!-- Tag Nav: Bar navigasi yang terkunci tetap di atas (fixed-top), berpadding sedang, dengan bayangan tipis (shadow-sm) -->
+  <nav class="navbar navbar-expand fixed-top py-2 official-navbar shadow-sm">
+    <!-- Kontainer fleksibel dengan padding kiri-kanan ekstra pada layar monitor komputer atau laptop besar -->
+    <div class="container-fluid px-md-5 d-flex justify-content-between align-items-center">
+      
+      <!-- Sisi Kiri Navbar: Area Penempatan Logo dan Nama Identitas Brand -->
+      <div class="d-flex align-items-center">
+        <!-- Tautan klik logo yang mengarah kembali ke halaman beranda (index.html) -->
+        <a class="navbar-brand p-0 m-0 d-flex align-items-center gap-2" href="index.html">
+          <!-- Menampilkan lambang crest resmi FC Barcelona dari server eksternal Wikimedia -->
+          <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_(crest).svg" alt="Logo" class="navbar-logo">
+          <!-- Teks brand "FC Barcelona" dengan jenis font khusus, ketebalan hitam maksimal, dan posisi sejajar di tengah -->
+          <span class="font-display fw-black text-dark brand-text align-self-center">FC Barcelona</span>
+        </a>
+      </div>
+      
+      <!-- Sisi Kanan Navbar: Barisan Tombol Navigasi Antar-Halaman -->
+      <div class="navbar-nav d-flex flex-row gap-2 gap-sm-3">
+        <!-- Tautan menu Beranda -->
+        <a class="nav-link fw-bold text-uppercase" href="index.html">Beranda</a>
+        <!-- Tautan menu Statistik -->
+        <a class="nav-link fw-bold text-uppercase" href="statistik.html">Statistik</a>
+        <!-- Tautan menu Pemain -->
+        <a class="nav-link fw-bold text-uppercase" href="pemain.html">Pemain</a>
+        <!-- Tautan menu Galeri diberi kelas 'active' karena ini adalah halaman yang sedang aktif dibuka saat ini -->
+        <a class="nav-link fw-bold text-uppercase active" href="galeri.html">Galeri</a>
+        <!-- Tautan menu Fans -->
+        <a class="nav-link fw-bold text-uppercase" href="fans.html">Fans</a>
+      </div>
+      
+    </div>
+  </nav>
+
+  <!-- ==================== BAGIAN AREA KONTEN UTAMA GALERI ==================== -->
+  <!-- Tag Main: Area konten inti dengan padding atas-bawah sedang, bersifat fleksibel (flex-grow-1), diberi batas atas mt-5 -->
+  <main class="py-5 flex-grow-1 mt-5">
+    <!-- Kontainer Bootstrap untuk mengunci konten di area tengah layar agar terlihat rapi dan presisi -->
+    <div class="container">
+      
+      <!-- Judul Utama Halaman Galeri: Menggunakan font display, posisi di tengah, margin bawah 5, tebal hitam, warna khusus -->
+      <h2 class="font-display text-center mb-5 display-5 fw-black main-title">Galeri Tim</h2>
+      
+      <!-- Membuka sistem baris (Grid) Bootstrap dengan celah/jarak antar kotak gambar otomatis sebesar ukuran 4 (g-4) -->
+      <div class="row g-4">
+        
+        <!-- KOTAK FOTO 1: Camp Nou (Laptop mengambil porsi 4 dari 12 kolom alias sepertiga layar, di HP otomatis penuh) -->
+        <div class="col-md-4">
+          <!-- Pembungkus gambar galeri dengan sudut membulat halus, proteksi overflow, efek bayangan, dan garis tepi tipis transparan -->
+          <div class="gallery-wrapper rounded-4 overflow-hidden shadow border border-dark border-opacity-10">
+            <!-- Elemen gambar responsif mengunci lebar-tinggi penuh 100%, otomatis terpotong rapi di tengah lewat 'object-cover' -->
+            <img class="img-fluid w-100 h-100 object-cover" src="https://images.pexels.com/photos/12313588/pexels-photo-12313588.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Camp Nou">
+          </div>
+        </div>
+        
+        <!-- KOTAK FOTO 2: Momen Selebrasi Tim -->
+        <div class="col-md-4">
+          <!-- Struktur pembungkus dan pengaturan gambar yang sama dengan kotak pertama demi menjaga konsistensi tampilan -->
+          <div class="gallery-wrapper rounded-4 overflow-hidden shadow border border-dark border-opacity-10">
+            <img class="img-fluid w-100 h-100 object-cover" src="https://images.pexels.com/photos/14363874/pexels-photo-14363874.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Selebrasi">
+          </div>
+        </div>
+        
+        <!-- KOTAK FOTO 3: Atmosfer Supporter Culers -->
+        <div class="col-md-4">
+          <div class="gallery-wrapper rounded-4 overflow-hidden shadow border border-dark border-opacity-10">
+            <img class="img-fluid w-100 h-100 object-cover" src="https://images.pexels.com/photos/12153268/pexels-photo-12153268.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Supporter">
+          </div>
+        </div>
+        
+      </div> <!-- Penutup elemen baris grid row -->
+    </div> <!-- Penutup elemen kontainer konten -->
+  </main>
+
+  <!-- ==================== BAGIAN FOOTER (BAWAH WEB) ==================== -->
+  <!-- Tag Footer: Berwarna gelap (bg-dark), teks putih, otomatis didorong ke dasar bawah halaman browser via 'mt-auto' -->
+  <footer class="py-4 text-center mt-auto bg-dark text-white footer-border">
+    <div class="container d-flex flex-column align-items-center justify-content-center text-center">
+      <!-- Teks slogan utama bawah berukuran besar level 3 (fs-3) lengkap dengan emoji piala trofi juara -->
+      <p class="font-display fw-bold fs-3 mb-2 w-100 text-white">Força Barça! 🏆</p>
+      <!-- Deskripsi apresiasi fans bermotif warna putih transparan pudar 50% (text-white-50) dengan lebar maksimal dikunci -->
+      <p class="text-white-50 small mb-1 w-100 footer-max-width">Terima kasih atas dukungan luar biasa dari para Culers di seluruh dunia sepanjang musim ini.</p>
+      <!-- Informasi hak cipta legalitas formal bertuliskan penanda tahun pembuatan digital 2026 -->
+      <p class="text-white-50 custom-copyright mb-0 w-100">&copy; 2026 FC Barcelona Fan Page. Dibuat dengan bangga untuk Blaugrana.</p>
+    </div>
+  </footer>
+
+  <!-- BOOTSTRAP BUNDLE JS: Memuat pustaka skrip java online dari Bootstrap agar fungsi responsif navbar berjalan lancar -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- LOGIKA JAVASCRIPT CUSTOM: Menghubungkan berkas script.js lokal untuk menjalankan interaktivitas kustom jika ada -->
+  <script src="script.js"></script>
+</body>
+</html>

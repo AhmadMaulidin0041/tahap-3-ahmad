@@ -1,0 +1,184 @@
+/* ==========================================================================
+   KAIDAH DESAIN PREMIUM - FC BARCELONA FAN PAGE
+   ========================================================================== */
+:root { 
+  --barca-blue: #004D98; 
+  --barca-red: #A50044; 
+  --barca-gold: #EDBB00; 
+  --premium-dark: #0B0E14;
+  --premium-light: #F4F6F9;
+}
+
+body { 
+  font-family: 'Raleway', sans-serif; 
+  min-height: 100vh; 
+  display: flex; 
+  flex-direction: column; 
+  background-color: #ffffff;
+  color: var(--premium-dark);
+  overflow-x: hidden; /* Mencegah layar pecah/geser ke samping di HP */
+}
+
+/* Tipografi Kelas Atas */
+.font-display { font-family: 'Playfair Display', serif; }
+.fw-black { font-weight: 900; }
+.tracking-widest { letter-spacing: 0.2rem; }
+.text-gold { color: var(--barca-gold) !important; }
+.main-title { color: var(--barca-blue); font-weight: 800; }
+
+/* Navbar Putih Premium[cite: 1] */
+.official-navbar {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 4px solid var(--barca-blue); 
+  transition: all 0.3s ease;
+}
+
+.navbar-logo {
+  width: 42px; 
+  height: 42px; 
+  object-fit: contain; 
+}
+
+.brand-text {
+  font-size: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 900;
+}
+
+.official-navbar .nav-link {
+  color: var(--premium-dark) !important;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  padding: 8px 16px !important;
+  border-radius: 50px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.official-navbar .nav-link:hover, 
+.official-navbar .nav-link.active {
+  color: #ffffff !important; 
+  background-color: var(--barca-blue);
+  box-shadow: 0 4px 12px rgba(0, 77, 152, 0.2);
+}
+
+/* Hero Section Responsif[cite: 1] */
+.hero-section { 
+  min-height: 50vh; 
+  background-image: url('https://images.pexels.com/photos/34649361/pexels-photo-34649361.jpeg?auto=compress&cs=tinysrgb&w=1920'); 
+  background-size: cover; 
+  background-position: center; 
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.hero-overlay { 
+  background: linear-gradient(135deg, rgba(0, 77, 152, 0.9) 0%, rgba(165, 0, 68, 0.95) 100%); 
+}
+
+.gold-glow { 
+  text-shadow: 0 4px 20px rgba(237, 187, 0, 0.3); 
+}
+
+.gold-divider { 
+  width: 80px; 
+  height: 4px; 
+  background-color: var(--barca-gold); 
+  border-radius: 50px; 
+}
+
+/* Form Styling & Input Glow */
+.premium-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+  border-radius: 24px !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control {
+  border: 2px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: var(--barca-blue) !important;
+  box-shadow: 0 0 0 4px rgba(0, 77, 152, 0.15) !important;
+}
+
+/* Kotak Stat / Pesan Supporter (Efek Kaca)[cite: 1] */
+.stat-card { 
+  backdrop-filter: blur(12px); 
+  background: #ffffff; 
+  border: 1px solid rgba(0, 77, 152, 0.08); 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.02);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+}
+
+.stat-card:hover { 
+  transform: translateY(-6px); 
+  box-shadow: 0 12px 25px rgba(0, 77, 152, 0.08);
+  border-color: rgba(0, 77, 152, 0.2);
+}
+
+/* Custom Scrollbar */
+#messagesContainer::-webkit-scrollbar {
+  width: 5px;
+}
+#messagesContainer::-webkit-scrollbar-track {
+  background: transparent;
+}
+#messagesContainer::-webkit-scrollbar-thumb {
+  background: rgba(165, 0, 68, 0.15);
+  border-radius: 10px;
+}
+#messagesContainer::-webkit-scrollbar-thumb:hover {
+  background: var(--barca-red);
+}
+
+/* Animasi Elemen Lembut[cite: 1] */
+@keyframes fadeUp { 
+  from { opacity: 0; transform: translateY(24px); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
+.anim-1 { animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-2 { animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+.anim-3 { animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both; }
+
+/* Media Queries Khusus HP Supaya Rapi Alami[cite: 1] */
+@media (max-width: 991.98px) {
+  .official-navbar {
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+  }
+  .official-navbar .container-fluid {
+    flex-direction: column !important;
+    gap: 8px;
+  }
+  .navbar-nav {
+    width: 100%;
+    justify-content: center;
+    background: #f8f9fa;
+    padding: 6px;
+    border-radius: 50px;
+    gap: 2px !important;
+  }
+  .official-navbar .nav-link {
+    font-size: 11px;
+    padding: 6px 10px !important;
+    text-align: center;
+    flex-grow: 1;
+  }
+  .brand-text { font-size: 17px; }
+  .navbar-logo { width: 34px; height: 34px; }
+}
+
+@media (max-width: 575.98px) {
+  .official-navbar .nav-link { font-size: 10px; padding: 4px 6px !important; }
+  .display-4 { font-size: 1.85rem !important; }
+  .fs-5 { font-size: 1rem !important; }
+}
